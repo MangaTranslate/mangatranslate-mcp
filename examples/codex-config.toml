@@ -1,0 +1,3 @@
+[mcp_servers.manga_translator]
+url = "https://www.mangatranslate.com/api/v3/mcp"
+bearer_token_env_var = "MANGA_API_KEY"

@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.MangaTranslate/mangatranslate-mcp",
+  "title": "MangaTranslate — AI Manga & Comic Translator MCP Server",
+  "description": "13-tool AI manga & comic translator MCP server: OCR, 100+ languages, typesetting & Document v5.",
+  "version": "3.0.0",
+  "websiteUrl": "https://www.mangatranslate.com/developers/mcp/",
+  "icons": [
+    {
+      "src": "https://www.mangatranslate.com/static/default/images/logo.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/MangaTranslate/mangatranslate-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.mangatranslate.com/api/v3/mcp"
+    }
+  ]
+}

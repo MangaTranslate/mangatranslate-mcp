@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "manga_translator": {
+      "type": "http",
+      "url": "https://www.mangatranslate.com/api/v3/mcp",
+      "headers": {
+        "Authorization": "Bearer ${MANGA_API_KEY}"
+      }
+    }
+  }
+}
