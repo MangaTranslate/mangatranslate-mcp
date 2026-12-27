@@ -1,9 +1,9 @@
-# MangaTranslate MCP Server & REST API v3 Starter Kit
+# MangaTranslate.com — MCP Server & REST API v3 Starter Kit
 
 [![MangaTranslate MCP server](https://glama.ai/mcp/servers/MangaTranslate/mangatranslate-mcp/badges/score.svg)](https://glama.ai/mcp/servers/MangaTranslate/mangatranslate-mcp)
 [![MangaTranslate MCP connector](https://glama.ai/mcp/connectors/io.github.MangaTranslate/mangatranslate-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.MangaTranslate/mangatranslate-mcp)
 
-Official documentation, client configurations, and starter templates for the **MangaTranslate (mangatranslate.com), operated by Ficory LLC**, stateless **Streamable HTTP Model Context Protocol (MCP) Server** (`13 tools`) and **REST API v3**.
+Official documentation, client configurations, and starter templates for the **MangaTranslate.com (operated by Ficory LLC)**, stateless **Streamable HTTP Model Context Protocol (MCP) Server** (`13 tools`) and **REST API v3**.
 
 Connect **Claude Code**, **Codex**, **Cursor**, **VS Code**, or any MCP-compatible AI coding agent directly to **`https://www.mangatranslate.com/api/v3/mcp`** to discover languages/models/fonts, upload manga/manhwa/comic pages directly to presigned S3 storage, run AI OCR & typesetting, inspect translated images, edit **Document v5** text layers, and re-render PNGs at **0 extra credits**—with zero local server process or SSE session required.
 
