@@ -2,6 +2,8 @@
 
 [![MangaTranslate MCP server](https://glama.ai/mcp/servers/MangaTranslate/mangatranslate-mcp/badges/score.svg)](https://glama.ai/mcp/servers/MangaTranslate/mangatranslate-mcp)
 [![MangaTranslate MCP connector](https://glama.ai/mcp/connectors/io.github.MangaTranslate/mangatranslate-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.MangaTranslate/mangatranslate-mcp)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-mangatranslate-mangatranslate-mcp-43bccedd/badge.svg)](https://www.tensorblock.co/mcp/servers/github-mangatranslate-mangatranslate-mcp-43bccedd)
+
 
 Official documentation, client configurations, and starter templates for the **MangaTranslate (mangatranslate.com), operated by Ficory LLC**, stateless **Streamable HTTP Model Context Protocol (MCP) Server** (`13 tools`) and **REST API v3**.
 
