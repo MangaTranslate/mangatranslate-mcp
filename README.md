@@ -25,6 +25,21 @@ Export your Personal API Token in your environment (never hardcode or commit API
 export MANGA_API_KEY="mt_pat_your_token_here"
 ```
 
+### npm CLI & Stdio Bridge (`npx mangatranslate-mcp`)
+
+For quick connectivity checks, generating client configs, or connecting stdio-only MCP clients to **`https://www.mangatranslate.com/api/v3/mcp`**:
+
+```bash
+# Verify live connectivity and list all 13 MCP tools (no API key required)
+npx -y mangatranslate-mcp --check
+
+# Print ready-to-copy config for Cursor, VS Code, Claude Code, Codex, or stdio
+npx -y mangatranslate-mcp --print-config cursor
+
+# Start a zero-dependency stdio-to-Streamable-HTTP bridge
+MANGA_API_KEY="mt_pat_your_token_here" npx -y mangatranslate-mcp
+```
+
 ### Claude Code
 
 ```bash
@@ -123,6 +138,7 @@ Source language is automatically detected by all recognition models. Full JSON S
 - **Firefox Add-ons**: [Manga Translate Extension](https://addons.mozilla.org/en-US/firefox/addon/manga-translate/)
 - **Google Play**: [MangaTranslate Android App](https://play.google.com/store/apps/details?id=com.mangatranslate.mobile)
 - **Windows PC Batch App (ZIP)**: [Download Latest ZIP](https://static.mangatranslate.com/MangaBatchTranslator-win-latest.zip)
+- **Open-Source Manga OCR Benchmark (MIT)**: [GitHub (`MangaTranslate/manga-ocr-bench`)](https://github.com/MangaTranslate/manga-ocr-bench) · [Hugging Face Dataset](https://huggingface.co/datasets/MangaTranslate/manga-ocr-bench)
 - **Contact**: `hello@mangatranslate.com` · Operated by **Ficory LLC** (Sheridan, WY, United States)
 
 ## License

@@ -1,0 +1,51 @@
+{
+  "name": "mangatranslate-mcp",
+  "version": "1.0.0",
+  "description": "MangaTranslate.com — Zero-dependency MCP CLI, stdio-to-Streamable-HTTP bridge, and starter templates for the 13-tool AI Manga, Manhwa & Comic Translator MCP Server (Ficory LLC).",
+  "type": "module",
+  "main": "./src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs"
+  },
+  "bin": {
+    "mangatranslate-mcp": "./bin/mangatranslate-mcp.mjs"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "examples/",
+    ".mcp.json",
+    "server.json",
+    "AGENTS.md",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test tests/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "manga-translator",
+    "ai-manga-translator",
+    "mcp-server",
+    "mcp",
+    "model-context-protocol",
+    "ocr",
+    "manhwa",
+    "webtoon",
+    "comic-translation",
+    "mangatranslate"
+  ],
+  "author": "MangaTranslate.com (Ficory LLC) <hello@mangatranslate.com> (https://www.mangatranslate.com/)",
+  "license": "MIT",
+  "homepage": "https://www.mangatranslate.com/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MangaTranslate/mangatranslate-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/MangaTranslate/mangatranslate-mcp/issues"
+  }
+}
