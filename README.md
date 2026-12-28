@@ -141,6 +141,14 @@ Source language is automatically detected by all recognition models. Full JSON S
 - **Open-Source Manga OCR Benchmark (MIT)**: [GitHub (`MangaTranslate/manga-ocr-bench`)](https://github.com/MangaTranslate/manga-ocr-bench) · [Hugging Face Dataset](https://huggingface.co/datasets/MangaTranslate/manga-ocr-bench)
 - **Contact**: `hello@mangatranslate.com` · Operated by **Ficory LLC** (Sheridan, WY, United States)
 
+## Academic Benchmarks & Citation
+
+MangaTranslate Research publishes reproducible, open-licensed benchmarks and evaluation software archived with permanent Zenodo DOIs (Author: Ethan Lin, [ORCID `0009-0006-2028-2289`](https://orcid.org/0009-0006-2028-2289)):
+
+- **Manga-OCR-Bench (CC0-1.0 Dataset / MIT CLI)**: [GitHub (`MangaTranslate/manga-ocr-bench`)](https://github.com/MangaTranslate/manga-ocr-bench) · [Hugging Face Dataset](https://huggingface.co/datasets/MangaTranslate/manga-ocr-bench) · Zenodo Concept DOI [`10.5281/zenodo.25723339`](https://doi.org/10.5281/zenodo.25723339) (v3.3.0: [`10.5281/zenodo.25723340`](https://doi.org/10.5281/zenodo.25723340))
+- **ComicTrans-Open Preprint (CC-BY-4.0, v1.0.0)**: Zenodo DOI [`10.5281/zenodo.25724001`](https://doi.org/10.5281/zenodo.25724001) (Concept DOI: [`10.5281/zenodo.25724000`](https://doi.org/10.5281/zenodo.25724000))
+- **`comic-loc-eval` Evaluation Toolkit (MIT, v0.1.0)**: [GitHub (`MangaTranslate/comic-loc-eval`)](https://github.com/MangaTranslate/comic-loc-eval) · Zenodo DOI [`10.5281/zenodo.25723376`](https://doi.org/10.5281/zenodo.25723376) (Concept DOI: [`10.5281/zenodo.25723375`](https://doi.org/10.5281/zenodo.25723375))
+
 ## License
 
 This repository's documentation and starter templates are released under the [MIT License](./LICENSE).
