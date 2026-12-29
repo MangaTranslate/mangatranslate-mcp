@@ -93,7 +93,9 @@ jobs:
             mangatranslate/mangatranslate-mcp:${{ steps.meta.outputs.major_minor }}
             mangatranslate/mangatranslate-mcp:latest
 
-      - name: Sync README.md to Docker Hub description
+      # Least-privilege Repo Read & Write PAT cannot PATCH Docker Hub repo descriptions (requires Delete scope or Web UI).
+      - name: Sync README.md to Docker Hub description (best-effort)
+        continue-on-error: true
         uses: peter-evans/dockerhub-description@v4
         with:
           username: ${{ vars.DOCKERHUB_USERNAME || 'mangatranslate' }}
