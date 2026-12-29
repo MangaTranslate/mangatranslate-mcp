@@ -1,6 +1,6 @@
 import readline from "node:readline";
 
-export const PACKAGE_VERSION = "1.0.0";
+export const PACKAGE_VERSION = "1.0.1";
 export const DEFAULT_MCP_URL = "https://www.mangatranslate.com/api/v3/mcp";
 export const MCP_PROTOCOL_VERSION = "2025-11-25";
 export const OFFICIAL_HOSTS = new Set(["www.mangatranslate.com", "mangatranslate.com"]);

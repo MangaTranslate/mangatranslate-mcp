@@ -1,6 +1,7 @@
 {
   "name": "mangatranslate-mcp",
-  "version": "1.0.0",
+  "version": "1.0.1",
+  "mcpName": "io.github.MangaTranslate/mangatranslate-mcp",
   "description": "MangaTranslate.com — Zero-dependency MCP CLI, stdio-to-Streamable-HTTP bridge, and starter templates for the 13-tool AI Manga, Manhwa & Comic Translator MCP Server (Ficory LLC).",
   "type": "module",
   "main": "./src/index.mjs",
