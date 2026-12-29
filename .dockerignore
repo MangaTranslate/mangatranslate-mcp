@@ -1,0 +1,9 @@
+.git
+.github
+tests
+node_modules
+*.tgz
+*.log
+.env
+.env.*
+.DS_Store

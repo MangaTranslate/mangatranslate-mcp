@@ -42,6 +42,18 @@ npx -y mangatranslate-mcp --print-config cursor
 MANGA_API_KEY="mt_pat_your_token_here" npx -y mangatranslate-mcp
 ```
 
+### Docker (`mangatranslate/mangatranslate-mcp`)
+
+Run the official non-root Alpine container (`linux/amd64` & `linux/arm64`) with zero local Node.js setup:
+
+```bash
+# Verify live connectivity and list all 13 MCP tools (no API key required)
+docker run --rm mangatranslate/mangatranslate-mcp --check
+
+# Start the stdio-to-Streamable-HTTP MCP bridge inside Docker
+docker run -i --rm -e MANGA_API_KEY="$MANGA_API_KEY" mangatranslate/mangatranslate-mcp
+```
+
 ### Claude Code
 
 ```bash
