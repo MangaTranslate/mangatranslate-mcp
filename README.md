@@ -14,6 +14,7 @@ Connect **Claude Code**, **Codex**, **Cursor**, **VS Code**, or any MCP-compatib
 ## Remote MCP Endpoint
 
 - **Streamable HTTP URL**: `https://www.mangatranslate.com/api/v3/mcp`
+- **Official MCP Registry**: `io.github.MangaTranslate/mangatranslate-mcp` (`v3.0.0`, [verify live on `registry.modelcontextprotocol.io`](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.MangaTranslate))
 - **Transport**: Stateless JSON over HTTPS (`MCP-Protocol-Version: 2025-11-25`)
 - **Required Headers**: `Content-Type: application/json` and `Accept: application/json, text/event-stream`
 - **Authentication**: Header-only Personal API Token via `Authorization: Bearer <MANGA_API_KEY>` (create keys at [mangatranslate.com/dashboard/api-keys/](https://www.mangatranslate.com/dashboard/api-keys/)). Discovery (`initialize`, `ping`, `tools/list`) and catalog tools (`get_target_languages`, `get_translation_models`, `get_fonts`, `get_translation_options`) work publicly without an API key.
@@ -148,6 +149,7 @@ Source language is automatically detected by all recognition models. Full JSON S
 - **Website**: [https://www.mangatranslate.com/](https://www.mangatranslate.com/)
 - **MCP Server Docs**: [https://www.mangatranslate.com/developers/mcp/](https://www.mangatranslate.com/developers/mcp/)
 - **REST API v3 Docs**: [https://www.mangatranslate.com/api-examples/](https://www.mangatranslate.com/api-examples/)
+- **Step-by-Step Tutorials**: [Remote MCP Setup](https://www.mangatranslate.com/tutorials/mangatranslate-remote-mcp-setup/) · [REST API v3 Batch](https://www.mangatranslate.com/tutorials/batch-translate-manga-chapters-api/) · [Studio Cleanup & Layered PSD](https://www.mangatranslate.com/tutorials/clean-typeset-manga-bubbles-studio-psd/) · [Glossary & BYOK](https://www.mangatranslate.com/tutorials/custom-glossary-prompt-and-byok-setup/)
 - **Chrome Web Store**: [Manga Translator Extension](https://chromewebstore.google.com/detail/manga-translator/lalcidikgkhicibmghdbbpdhpelpdbdn)
 - **Firefox Add-ons**: [Manga Translate Extension](https://addons.mozilla.org/en-US/firefox/addon/manga-translate/)
 - **Google Play**: [MangaTranslate Android App](https://play.google.com/store/apps/details?id=com.mangatranslate.mobile)
